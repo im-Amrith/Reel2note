@@ -1,0 +1,28 @@
+# Ignore node modules
+node_modules/
+
+# Ignore WhatsApp session data (contains auth tokens)
+tokens/
+*.data.json
+
+# Ignore environment variables
+.env
+.env.local
+
+# Ignore logs
+*.log
+npm-debug.log*
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ignore temp files
+temp/
+tmp/
